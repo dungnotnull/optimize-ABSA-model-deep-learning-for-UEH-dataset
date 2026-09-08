@@ -1,0 +1,468 @@
+﻿Text,Aspect,Error_Type,True_Label,Pred_Label
+"Hoàng Nhi
+TTS KD em có cần nộp Portfolio không c ?",FIN-STU,Aspect False Alarm,Absent,Present
+"Hoàng Nhi
+TTS KD em có cần nộp Portfolio không c ?",CAREER,Aspect Miss,Present,Absent
+"Cho em xin review nghành kế toán doanh nghiệp UEH với ạ? Chị học ở đây đụng vô học phần chuyên nghành là khó qua môn, có qua điểm cũng thấp ah nên căng thẳng lắm em ah. Nên cân nhắc kỹ, đam mê lắm hả học.",EDU-PROG,Sentiment Mismatch,Tiêu cực,Tích cực
+"Thay vì suy nghĩ, buồn nản thì cố gắng học tập thật tốt em ạ. Kết quả học tập tốt chính là động lực để bản thân cố gắng tiếp",SUP-SERV,Aspect Miss,Present,Absent
+"Thay vì suy nghĩ, buồn nản thì cố gắng học tập thật tốt em ạ. Kết quả học tập tốt chính là động lực để bản thân cố gắng tiếp",STU-QUAL,Aspect False Alarm,Absent,Present
+Nói thiệt chị hong thích Kế toán đâu em vì nó mệt não dữ… nhưng có nền tảng tốt.,EDU-PROG,Sentiment Mismatch,Trung tính,Tích cực
+Bạn nên liên hệ với thầy cô phụ trách thu học phí bên trường nha. Trong thông báo đăng ký học phần và nộp học phí có để.,FIN-STU,Sentiment Mismatch,Tích cực,Trung tính
+Em để quên đồ ở phòng học của cs E thì có dì lao công kiểm phòng rồi giữ đồ lại như cs B ko ạ.….,CAREER,Aspect False Alarm,Absent,Present
+"có thuyết trình, có bài tập, có teamwork, có vẽ, có design. ei nchung thấy môn này là cái phạm trù nào cũng phải đụng vô tí á. dqt theo t là không cao, cũng không thấp. cuối kì thi dự án bày ra ở sảnh b, gkhao chấm xong battle vs gkhao. và điểm k cao cx k thấp luôn. nhma tổng quan t nghĩ 8+ dễ. quá trình học gọi là dễ cũng đúng, học bth k áp lực đâu nhma trong tất cả những môn vừa học t sẽ đánh giá môn này ấy nhất:)))) trừ buổi đầu ra cbh tới tiết môn này mà t zui vì tiết nào tới cũng có dl",EDU-PROG,Aspect Miss,Present,Absent
+Việc phàn nàn chất lượng vẫn diễn ra quanh năm nay chứ không phải ngay bây giờ. HỌC PHÍ TĂNG nó góp phần làm việc bức xúc ngày càng mạnh thêm thôi chứ không phải là không ảnh hưởng nên mỗi sinh viên đều được quyền feedback.,EXTRA,Aspect False Alarm,Absent,Present
+"Đa phần intern kh kí hợp đồng á a/chị, mma đến mail nhận việc kh có cũng hơi kỳ",CAREER,Sentiment Mismatch,Trung tính,Tiêu cực
+"Trâm Nguyễn: Tr người gì mà vừa dễ thương vừa tốt bụng nữa, Giáng sinh ông già Noel tặng cho 1 cục kẹo nhe",SUP-SERV,Aspect Miss,Present,Absent
+có môn mình thi từ 24/11 lận cơ mà giờ vẫn chưa có điểm luôn =)))) tùy gv á,EDU-PROG,Aspect Miss,Present,Absent
+có môn mình thi từ 24/11 lận cơ mà giờ vẫn chưa có điểm luôn =)))) tùy gv á,STU-QUAL,Aspect False Alarm,Absent,Present
+"""Sinh viên tốt nghiệp ngành Logistics và Quản lý chuỗi cung ứng có năng lực đảm nhiệm các vị trí sau...""",CAREER,Sentiment Mismatch,Trung tính,Tích cực
+mình thấy chỉ có hệ thường mới có hay s ấy :((,EDU-PROG,Aspect Miss,Present,Absent
+"1. E cần bỏ suy nghĩ là giấu hay không giấu.
+2. Khi các e đi xin việc, làm bất cứ gì điều quan trọng nhất là phải tìm hiểu thông tin. 
+Ví dụ như luật lao động cấm phân biệt đối xử. Như vậy trong trường hợp phỏng vấn mà hỏi về vấn đề này thì nhân sự cũng quá có vấn đề và k tuân thủ. Mà đối với cty k tuân thủ luật lao động thì sau này cũng xảy ra tranh chấp phiền phức thôi. 
+3. Tìm công ty tốt, giá trị lâu dài mà làm đừng vì bí quá làm đại. 
+4. Cần plan trước là mình sẽ làm gì trong thời gian nghỉ sanh. Hứng thú với gì, có cần phải học thêm gì để nâng cao nghiệp vụ trong giai đoạn thai sản không. Tận lực nhờ chồng/ba mẹ / người quen hỗ trợ, đừng ngại. 
+5. Đời nhiều biến cố nên k ai plan được quá dài / đủ kiên nhẫn mà đi theo, tuy nhiên 3-5 năm thì hoàn toàn kiểm soát được. Trong thời đại cạnh tranh thì phải tận dụng từng phút giây. học kinh tế thì phải biết mình cần bổ sung gì cho ngành nghề của m, tài chính thì cfa, kiểm soát rủi ro thì frm, kế toán thì cpa/acca, chung chung chưa biết gì thì những kĩ năng mềm khác như sql / power BI…
+
+https://thuvienphapluat.vn/phap-luat/doanh-nghiep-co-duoc-thuc-hien-thu-tuc-thu-thai-doi-voi-lao-dong-nu-nhu-mot-muc-kiem-tra-the-chat-d-813674-118147.html",CAREER,Aspect False Alarm,Absent,Present
+"Ê, thứ tự ĐRL với GPA quen quen =))).",FIN-STU,Aspect Miss,Present,Absent
+"Ê, thứ tự ĐRL với GPA quen quen =))).",OTHER,Aspect False Alarm,Absent,Present
+"""Theo nguyên tắc thì kết quả học tập là thông tin cá nhân...""",SUP-SERV,Aspect False Alarm,Absent,Present
+"""Theo nguyên tắc thì kết quả học tập là thông tin cá nhân...""",STAFF,Aspect Miss,Present,Absent
+Khoe nhỏ Phạm Thị Kiều Nga này thực tập Big4 ạ.,OTHER,Aspect Miss,Present,Absent
+"trời ơi fomo dữ v trời, tui 2k thất nghiệp nửa năm rồi",CAREER,Aspect Miss,Present,Absent
+Em chưa biết được điểm nhưng khá chắc là mình sẽ rớt ạ. Em mới thi thôi ạ. Bây giờ đăng ký thì có được không ạ? Nếu không sẽ qua mất học kỳ cuối 2024 và kỳ tiếp theo mới đăng ký được,STU-QUAL,Aspect Miss,Present,Absent
+Em xem ở link này thử nha https://tuyensinh.ueh.edu.vn/bai-viet/thue-dai-hoc-chinh-quy-chuong-trinh-chuan/,SUP-SERV,Aspect Miss,Present,Absent
+Cho em xin review nghành kế toán doanh nghiệp UEH với ạ? tóc chị rụng sắp hết r e 😓,EDU-PROG,Sentiment Mismatch,Trung tính,Tiêu cực
+bạn thử vay sinh iên á bạn hoặc học bỏng hổ trợ á,FIN-STU,Sentiment Mismatch,Trung tính,Tích cực
+"In CV chỗ Quang Vũ đi bạn, bạn làm sai ngta chỉnh giúp bạn luôn :))))",SUP-SERV,Aspect Miss,Present,Absent
+"In CV chỗ Quang Vũ đi bạn, bạn làm sai ngta chỉnh giúp bạn luôn :))))",CAREER,Aspect False Alarm,Absent,Present
+"Kỹ năng mềm thi trắc nghiệm nha, anh rcm cô Trần Thanh Tâm nha siêu đỉnh với em sẽ đc rèn luyện nhìu kỹ năng",EDU-PROG,Aspect False Alarm,Absent,Present
+"Đại học thì tự học là chính nhe, ko phải như cấp 3 mà thấp cô care từ a đến z...",EDU-PROG,Aspect Miss,Present,Absent
+"Cho em xin ý kiến mọi người những môn sau đây nên học thầy cô nào thì dễ ạ 
+1. Nguyên lý kế toán
+2. Kinh tế vĩ mô
+3.TA lĩnh vực công nghệ truyền thống và thiết kế
+4. Cơ sở công nghệ thông tin
+5. Toán dành cho kinh tế và quản trị
+6. Triết học Mác Lê Nin
+7. Tư duy thiết kếVĩ mô cô Thủyyyyy
+Triết cô Kiênnnn
+Nlkt thầy Toànnn
+Tiếng Anh thầy Thắnggg Vĩ mô cô Thủyyyyy Triết cô Kiênnnn Nlkt thầy Toànnn Tiếng Anh thầy Thắnggg",STAFF,Aspect Miss,Present,Absent
+"Phân tích tài chính cố gắng học chăm lên nha, dễ rớt lắm í kiểu hong biết đường mà tự học lại lun ó",EDU-PROG,Sentiment Mismatch,Tiêu cực,Tích cực
+mình đã có MST rồi với chị cũng trao đổi kĩ về vấn đề lương nên mình cũng yên tâm chút chút,CAREER,Aspect Miss,Present,Absent
+"Tốt nghiệp đúng hạn đã là rất giỏi r bạn nha, cả 1 quá trình bạn nỗ lực và đạt đc giỏi mik tin ba mẹ b đã rất tự hào và hạnh phúc.
+Mik gửi b câu này: Núi này cao còn có núi cao hơn.
+Bạn đã cố gắng đến giây phút cuối cùng thì b có quyền tự hào về bản thân, đừng chỉ vì v mà hoãn lễ tốt nghiệp, nó thiêng liêng, hạnh phúc lắm b nha.
+Đừng áp lực vì chưa có chỗ làm xịn, lương cao như bạn như bè ơe hiện tại mà buồn hay thấy chưa xứng đang lm lễ . Mỗi ng có sưuwaj chọn con đường riêng. Quan trọng d đích b mún đến là đâu và b thấy hài lòng là đc.
+LÀM LỄ ĐÚNG HẠN ĐI NHA.
+(Đừng hỏi sao mik khuyên hay v tại mik cx chưa đi làm haha) Tốt nghiệp đúng hạn đã là rất giỏi r bạn nha, cả 1 quá trình bạn nỗ lực và đạt đc giỏi mik tin ba mẹ b đã rất tự hào và hạnh phúc. Mik gửi b câu này: Núi này cao còn có núi cao hơn. Bạn đã cố gắng đến giây phút cuối cùng thì b có quyền tự hào về bản thân, đừng chỉ vì v mà hoãn lễ tốt nghiệp, nó thiêng liêng, hạnh phúc lắm b nha. Đừng áp lực vì chưa có chỗ làm xịn, lương cao như bạn như bè ơe hiện tại mà buồn hay thấy chưa xứng đang lm lễ . Mỗi ng có sưuwaj chọn con đường riêng. Quan trọng d đích b mún đến là đâu và b thấy hài lòng là đc. LÀM LỄ ĐÚNG HẠN ĐI NHA. (Đừng hỏi sao mik khuyên hay v tại mik cx chưa đi làm haha)",CAREER,Aspect False Alarm,Absent,Present
+"Tốt nghiệp đúng hạn đã là rất giỏi r bạn nha, cả 1 quá trình bạn nỗ lực và đạt đc giỏi mik tin ba mẹ b đã rất tự hào và hạnh phúc.
+Mik gửi b câu này: Núi này cao còn có núi cao hơn.
+Bạn đã cố gắng đến giây phút cuối cùng thì b có quyền tự hào về bản thân, đừng chỉ vì v mà hoãn lễ tốt nghiệp, nó thiêng liêng, hạnh phúc lắm b nha.
+Đừng áp lực vì chưa có chỗ làm xịn, lương cao như bạn như bè ơe hiện tại mà buồn hay thấy chưa xứng đang lm lễ . Mỗi ng có sưuwaj chọn con đường riêng. Quan trọng d đích b mún đến là đâu và b thấy hài lòng là đc.
+LÀM LỄ ĐÚNG HẠN ĐI NHA.
+(Đừng hỏi sao mik khuyên hay v tại mik cx chưa đi làm haha) Tốt nghiệp đúng hạn đã là rất giỏi r bạn nha, cả 1 quá trình bạn nỗ lực và đạt đc giỏi mik tin ba mẹ b đã rất tự hào và hạnh phúc. Mik gửi b câu này: Núi này cao còn có núi cao hơn. Bạn đã cố gắng đến giây phút cuối cùng thì b có quyền tự hào về bản thân, đừng chỉ vì v mà hoãn lễ tốt nghiệp, nó thiêng liêng, hạnh phúc lắm b nha. Đừng áp lực vì chưa có chỗ làm xịn, lương cao như bạn như bè ơe hiện tại mà buồn hay thấy chưa xứng đang lm lễ . Mỗi ng có sưuwaj chọn con đường riêng. Quan trọng d đích b mún đến là đâu và b thấy hài lòng là đc. LÀM LỄ ĐÚNG HẠN ĐI NHA. (Đừng hỏi sao mik khuyên hay v tại mik cx chưa đi làm haha)",OTHER,Aspect Miss,Present,Absent
+"Cho em xin Review Blindbox secret ạ: 
+- Thầy Nguyễn Văn Trọn ( Kinh tế chính trị Mác LêNin )
+- Thầy Trần Thanh Tâm ( Kỹ năng mềm )
+- Thầy Lê Tấn Phước ( Nhập môn tâm lý học )
+- Cô Dương Thị Thuý Uyên ( Tiếng Anh lĩnh vực Kinh doanh )
+- Thầy Phạm Ngọc Toàn ( Nguyên lý kế toán )
+- Cô Nguyễn Thảo Nguyên ( Thống kê ứng dụng trong KT và KD )
+- Thầy Trần Bá Thọ ( Kinh tế vĩ mô ) 
+- Cô Phạm Thị Lý ( Chủ nghĩa xã hội khoa học ) 
+Sau 1 học kỳ đã trôi qua, em nhận thấy rằng việc mình hiểu được tính cách và cách làm việc của thầy cô là quan trọng không kém. Nên em tha thiết mấy anh chị cho em xin 1 chút về những thầy cô mà anh chị biết ạ. Bé K50 xin chân thành cảm ơn 
+*Note: ảnh chống trôi*",EDU-PROG,Aspect Miss,Present,Absent
+"Cho em xin Review Blindbox secret ạ: 
+- Thầy Nguyễn Văn Trọn ( Kinh tế chính trị Mác LêNin )
+- Thầy Trần Thanh Tâm ( Kỹ năng mềm )
+- Thầy Lê Tấn Phước ( Nhập môn tâm lý học )
+- Cô Dương Thị Thuý Uyên ( Tiếng Anh lĩnh vực Kinh doanh )
+- Thầy Phạm Ngọc Toàn ( Nguyên lý kế toán )
+- Cô Nguyễn Thảo Nguyên ( Thống kê ứng dụng trong KT và KD )
+- Thầy Trần Bá Thọ ( Kinh tế vĩ mô ) 
+- Cô Phạm Thị Lý ( Chủ nghĩa xã hội khoa học ) 
+Sau 1 học kỳ đã trôi qua, em nhận thấy rằng việc mình hiểu được tính cách và cách làm việc của thầy cô là quan trọng không kém. Nên em tha thiết mấy anh chị cho em xin 1 chút về những thầy cô mà anh chị biết ạ. Bé K50 xin chân thành cảm ơn 
+*Note: ảnh chống trôi*",STAFF,Aspect False Alarm,Absent,Present
+"""Em ban đầu muốn vào kdqt, em có thế mạnh ngoại ngữ...""",EDU-PROG,Aspect Miss,Present,Absent
+"""Em ban đầu muốn vào kdqt, em có thế mạnh ngoại ngữ...""",CAREER,Aspect False Alarm,Absent,Present
+Đi dạy ấ b,CAREER,Aspect Miss,Present,Absent
+"Bạn biết và đã làm NCKH nhỉ nên bạn hiểu rõ vấn đề chạy số liệu. Bạn là sinh viên UEH nhỉ nên bạn 'biết' 'SINH VIÊN UEH TOÀN LÀ NHỮNG KẺ NGỤY KHOA HỌC?' Nếu bạn không phải sinh viên UEH, ở đây chúng tôi không chào đón một kẻ ngụy tạo vấn đề. Nếu bạn là sinh viên UEH, xin lỗi nhưng vấn đề của bạn bao gồm cả bạn. Bạn nhân danh 'công lý' 'Khoa học' nhưng bạn lại quy chụp, ngụy tạo vấn đề, lập luận thiếu logic. Bạn viết cái bài này ra để lên án chính mình à?",RES-QUAL,Aspect Miss,Present,Absent
+dạ em suy nghĩ kĩ lắm rồi á anh...,EDU-PROG,Aspect Miss,Present,Absent
+dạ em suy nghĩ kĩ lắm rồi á anh...,OTHER,Aspect False Alarm,Absent,Present
+"""dở vận động thì học môn nào cũn khó thui 😖""",EDU-PROG,Aspect Miss,Present,Absent
+Cho em xin 1 slot với ạ,CAREER,Aspect False Alarm,Absent,Present
+Cho em xin 1 slot với ạ,EXTRA,Aspect Miss,Present,Absent
+Mọi người cho em xin review ngành logistic hệ kỹ sư với ạ,EDU-PROG,Aspect False Alarm,Absent,Present
+"""Học vui lắm em, em vào đi em còn cHỊ hối hận r 🫶""",EDU-PROG,Sentiment Mismatch,Tiêu cực,Tích cực
+"""Nguyễn Kim Ngân 2đ á Kim Ngân, chắc là 0.8 0.8 0.4""",EDU-PROG,Aspect Miss,Present,Absent
+"""Nguyễn Kim Ngân 2đ á Kim Ngân, chắc là 0.8 0.8 0.4""",FIN-STU,Aspect False Alarm,Absent,Present
+Điều mình muốn thay đổi nhất trong quá khứ là gì?,EDU-PROG,Aspect False Alarm,Absent,Present
+Điều mình muốn thay đổi nhất trong quá khứ là gì?,OTHER,Aspect Miss,Present,Absent
+Nhanh trí thay đổi đề tài liên quan đến công ty start-up.,EDU-PROG,Aspect False Alarm,Absent,Present
+"hiệp hội những ngừi bối rối =))) 1. tự tìm và khuyến khích tìm cty hoạt động trên 3 năm, không tìm công ty redflag hay có phốt nguy cơ phá sản.",EXTRA,Aspect False Alarm,Absent,Present
+"Mấy bợn đóng cả khóa 3,4 năm pk ạ.",FIN-STU,Sentiment Mismatch,Trung tính,Tiêu cực
+làm NNCT thoi Dũng,RES-QUAL,Aspect Miss,Present,Absent
+làm NNCT thoi Dũng,OTHER,Aspect False Alarm,Absent,Present
+Dạ em chào các anh chị học về luật kinh tế ở những khoá trước cho e xin review thêm về ngành này với ạ! Em đã tìm hiểu về ngành nhưng mà em muốn biết thêm nhiều hơn nữa.Dạ em cảm ơn mọi người nhiều...Hoàng Gia Bảo kkk real !?!!,EDU-PROG,Sentiment Mismatch,Trung tính,Tích cực
+Em có thể theo hướng tài chính doanh nghiệp hoặc đầu tư nha,CAREER,Aspect False Alarm,Absent,Present
+564 dạ mình cũng nghĩ vậy...,OTHER,Aspect False Alarm,Absent,Present
+"""20 phút đấy của chị đã truyền cảm hứng cho tôi Nhưng vẫn ch thể xô đổ được hành trình pvan của Xuân Tùng trong lòng tôi""",OTHER,Aspect Miss,Present,Absent
+"Chào em nhé, học Tài Chính sẽ học về dòng tiền, kế toán, ngân hàng nè em. Sau khi ra trường em có thể làm về mảng ngân hàng, chứng khoán, về đầu tư, kế toán,...",CAREER,Aspect False Alarm,Absent,Present
+"Mình thấy MB bank có cho vay, b thử đến chi nhánh của Mb hỏi thông tin về vay cho học sinh/sinh viên chi trả học phí xem",FIN-STU,Sentiment Mismatch,Tích cực,Trung tính
+ai mắng trường trên mxh elm đều combat hết sức nma riết rồi elm k dám hó hé lun đó...,STU-QUAL,Aspect Miss,Present,Absent
+Không á em điều kiện học bổng mức giỏi là ĐHT >= 3.2 và ĐRL >= 80. Em được xét ở mức khá nha,FIN-STU,Aspect False Alarm,Absent,Present
+"Tiếp nối bài đăng kí túc xá, là có nhiều cặp đôi sao mà ôm hôn, thí điều nút lưỡi ngay thanh thiên bạch nhật ở ktx, các bạn có thấy điều đó nó quá đáng khi ngay ở nới công cộng mà lại là cơ sở thuộc Đại học không nhỉ. Thí dụ mà mắc hôn ha ôm quá mà muốn người ta thấy thì ra phố đi bộ rồi la lớn “tôi và người yêu mắc hôn lắm rồi” rồi làm gì làm để tạo chú ý. RCM là có mấy box kara 2 người thì dô đó đi mấy cha mấy mẹ. Sao mà góp ý chứ cũng trơ trơ, thân ái.Diệp Anh Thư
+ai ai biết j đou",EDU-PROG,Aspect Miss,Present,Absent
+"Tiếp nối bài đăng kí túc xá, là có nhiều cặp đôi sao mà ôm hôn, thí điều nút lưỡi ngay thanh thiên bạch nhật ở ktx, các bạn có thấy điều đó nó quá đáng khi ngay ở nới công cộng mà lại là cơ sở thuộc Đại học không nhỉ. Thí dụ mà mắc hôn ha ôm quá mà muốn người ta thấy thì ra phố đi bộ rồi la lớn “tôi và người yêu mắc hôn lắm rồi” rồi làm gì làm để tạo chú ý. RCM là có mấy box kara 2 người thì dô đó đi mấy cha mấy mẹ. Sao mà góp ý chứ cũng trơ trơ, thân ái.Diệp Anh Thư
+ai ai biết j đou",OTHER,Aspect False Alarm,Absent,Present
+"""Các em 2k7 cân nhắc kĩ lưỡng nhé ^^ - # 🤔CHỌN NGÀNH, CHỌN TRƯỜNG, CHỌN SAO CHO ĐÚNG ???""",EDU-PROG,Aspect Miss,Present,Absent
+Thành tích đây hả anh - Góc tìm đồng đội Hội thao Khoa Quản trị,EXTRA,Aspect False Alarm,Absent,Present
+Tuyệt vời lúm. Share vía 4 cho em nó kìa,SUP-SERV,Aspect False Alarm,Absent,Present
+Tuyệt vời lúm. Share vía 4 cho em nó kìa,OTHER,Aspect Miss,Present,Absent
+"Vũ Quỳnh Như bạn liên hệ tư vấn tuyển sinh UEH để được hỗ trợ chính xác và chi tiết hơn nhe
+https://tuyensinh.ueh.edu.vn/",SUP-SERV,Aspect Miss,Present,Absent
+"lên ytb xem á, mò trong dưới 6 tiếng là có web xanh sạch đẹp ngay",SUP-SERV,Aspect False Alarm,Absent,Present
+"lên ytb xem á, mò trong dưới 6 tiếng là có web xanh sạch đẹp ngay",FACILITIES,Aspect False Alarm,Absent,Present
+"lên ytb xem á, mò trong dưới 6 tiếng là có web xanh sạch đẹp ngay",OTHER,Aspect Miss,Present,Absent
+"Nếu được thì đi thực tập trước thời gian khoảng vài tháng đi nè, trong trường hợp thấy hkdn mà mối quan hệ với leader ko đc tốt thì mình chuyển sang kltn thui vì chưa đến kỳ 7 mà. Còn nếu muốn đổi doanh nghiệp thực tập lần 2 cũng ngon luôn. Với có mấy bài mẫu của những ac khóa trước ấy, nên mình đọc xem cái nào hợp khả năng hơn nè. Khuyên thì anh khuyên hkdn đó, chứ sức ko quen làm nghiên cứu khoa học mà làm kltn thì nan lắm đa",EDU-PROG,Aspect Miss,Present,Absent
+"Nếu được thì đi thực tập trước thời gian khoảng vài tháng đi nè, trong trường hợp thấy hkdn mà mối quan hệ với leader ko đc tốt thì mình chuyển sang kltn thui vì chưa đến kỳ 7 mà. Còn nếu muốn đổi doanh nghiệp thực tập lần 2 cũng ngon luôn. Với có mấy bài mẫu của những ac khóa trước ấy, nên mình đọc xem cái nào hợp khả năng hơn nè. Khuyên thì anh khuyên hkdn đó, chứ sức ko quen làm nghiên cứu khoa học mà làm kltn thì nan lắm đa",CAREER,Aspect False Alarm,Absent,Present
+"""K50 sương sương gần 39 củ (chương trình TV và chưa đk thể chất), vì năm nhất nên đi học tương đối nhàn...""",EDU-PROG,Aspect False Alarm,Absent,Present
+"""Mỹ Hạnh uhm. Cmt này thật sự là một tác phẩm xuất sắc, không chỉ bởi cách hành văn tinh tế mà còn bởi chiều sâu của nội dung. Từng câu, từng chữ trong cmt được chọn lựa cẩn thận, thể hiện sự tỉ mỉ và sáng tạo của người viết. Cách miêu tả sự việc, cảm xúc rất chân thật, khiến người đọc có thể dễ dàng hình dung và cảm nhận được mọi thứ như chính họ đang trải qua. Ngoài ra, cmt còn chứa đựng những thông điệp nhân văn sâu sắc, khơi dậy những suy nghĩ và cảm xúc từ tận đáy lòng. Đó không chỉ là một cmt mà còn là một tác phẩm nghệ thuật, nơi ngôn từ và cảm xúc hòa quyện thành một, để lại ấn tượng khó phai trong tâm trí người đọc.""",EDU-PROG,Aspect False Alarm,Absent,Present
+"""Mỹ Hạnh uhm. Cmt này thật sự là một tác phẩm xuất sắc, không chỉ bởi cách hành văn tinh tế mà còn bởi chiều sâu của nội dung. Từng câu, từng chữ trong cmt được chọn lựa cẩn thận, thể hiện sự tỉ mỉ và sáng tạo của người viết. Cách miêu tả sự việc, cảm xúc rất chân thật, khiến người đọc có thể dễ dàng hình dung và cảm nhận được mọi thứ như chính họ đang trải qua. Ngoài ra, cmt còn chứa đựng những thông điệp nhân văn sâu sắc, khơi dậy những suy nghĩ và cảm xúc từ tận đáy lòng. Đó không chỉ là một cmt mà còn là một tác phẩm nghệ thuật, nơi ngôn từ và cảm xúc hòa quyện thành một, để lại ấn tượng khó phai trong tâm trí người đọc.""",STU-QUAL,Aspect Miss,Present,Absent
+"""Mỹ Hạnh ủa em....""",EDU-PROG,Aspect False Alarm,Absent,Present
+"""Mỹ Hạnh ủa em....""",OTHER,Aspect Miss,Present,Absent
+Nguyễn Thạch Thảo học nhàn ha,EDU-PROG,Aspect Miss,Present,Absent
+Nguyễn Thạch Thảo học nhàn ha,OTHER,Aspect False Alarm,Absent,Present
+"very good nhma phải có tiếng anh tốt nha, chịu chi tiền một xíu",FIN-STU,Aspect False Alarm,Absent,Present
+"very good nhma phải có tiếng anh tốt nha, chịu chi tiền một xíu",EXTRA,Aspect Miss,Present,Absent
+“Hồi kì 1 mình thi là có luật tham nhũng nha”,EDU-PROG,Aspect Miss,Present,Absent
+"Thầy Nguyễn Thế Hùng rất rất hiền, có tâm, chăm phát biểu sẽ có nh điểm cộng",STAFF,Aspect False Alarm,Absent,Present
+"Thầy Thăng hơi khó 1 chút nha bạn, học thầy khó mà ngủ lắm, vì thầy hay gọi trả lời câu hỏi của thầy..lúc mình học mình không thích cách dạy của thầy lắm, nhưng đqt của thầy thì ổn..từ 7 đến 9.5",STAFF,Aspect False Alarm,Absent,Present
+Bao Nguyen làm BTC thì time đâu mà lo cho partner,CAREER,Aspect False Alarm,Absent,Present
+Bao Nguyen làm BTC thì time đâu mà lo cho partner,EXTRA,Aspect Miss,Present,Absent
+"Nguyễn Lily
+kéo co thoi",CAREER,Aspect Miss,Present,Absent
+"Nguyễn Lily
+kéo co thoi",OTHER,Aspect False Alarm,Absent,Present
+Bạn ơi b ra đi ipad mà bạn xuống dòng khúc đó mình hú hồn á bạn,FIN-STU,Aspect Miss,Present,Absent
+"Khánh Vân thiệt lun, hỏi tới DSA rồi thì mn giúp cái gì bây giờ =)))",SUP-SERV,Aspect Miss,Present,Absent
+"Khánh Vân thiệt lun, hỏi tới DSA rồi thì mn giúp cái gì bây giờ =)))",OTHER,Aspect False Alarm,Absent,Present
+Chị cũng mới học năm 1 ngành này nên chưa review cho em dc 🥹,EDU-PROG,Sentiment Mismatch,Tích cực,Trung tính
+Chúc em đỗ UEH nhé,CAREER,Aspect False Alarm,Absent,Present
+Chúc em đỗ UEH nhé,OTHER,Aspect Miss,Present,Absent
+Cho em xin review nghành kế toán doanh nghiệp UEH với ạ? Học i dui dữ lắm 😀,EDU-PROG,Sentiment Mismatch,Tiêu cực,Tích cực
+"""Hiện nay DSA đã xóa hết các hình rồi á""",EDU-PROG,Aspect False Alarm,Absent,Present
+"""Hiện nay DSA đã xóa hết các hình rồi á""",SUP-SERV,Aspect Miss,Present,Absent
+"""Ngân Phạm là lên trực tiếp phòng DSA hay sao ạ hay mình viết mail thôi ạ""",EDU-PROG,Aspect Miss,Present,Absent
+"""Ngân Phạm là lên trực tiếp phòng DSA hay sao ạ hay mình viết mail thôi ạ""",SUP-SERV,Aspect False Alarm,Absent,Present
+Mn cho em hỏi mình có nhận mail xác nhận j ko ạ ?,SUP-SERV,Aspect False Alarm,Absent,Present
+Mn cho em hỏi mình có nhận mail xác nhận j ko ạ ?,FIN-STU,Aspect Miss,Present,Absent
+"2 dợ iu của anh
+Minh Trang
+ - Ban tổ chức chương trình Khám Phá Sự Năng Động 2024",EXTRA,Sentiment Mismatch,Tích cực,Trung tính
+"bạn tới trực tiếp phòng dsa hỏi đi bạn, trả lời qua mail bất tiện, delay với đôi lúc thông tin mình truyền đạt bị hiểu sai",SUP-SERV,Sentiment Mismatch,Trung tính,Tiêu cực
+Trường mình có cho học song ngành đó bạn tham khảo thử nhé,EDU-PROG,Sentiment Mismatch,Tích cực,Trung tính
+Nên học song ngành (vẫn giữ ngành đang học nhưng học thêm ngành mới song song nhau)...,EDU-PROG,Sentiment Mismatch,Tích cực,Trung tính
+"Lâm Hải Đăng Khoa học sự kiện vuiii nha, nhgma pải chăm chạy sk, giao tiếp tốt nữa là một lợi thế🥰",EDU-PROG,Aspect Miss,Present,Absent
+"Lâm Hải Đăng Khoa học sự kiện vuiii nha, nhgma pải chăm chạy sk, giao tiếp tốt nữa là một lợi thế🥰",SUP-SERV,Aspect False Alarm,Absent,Present
+"Lâm Hải Đăng Khoa học sự kiện vuiii nha, nhgma pải chăm chạy sk, giao tiếp tốt nữa là một lợi thế🥰",CAREER,Aspect False Alarm,Absent,Present
+"Mình xin phép ngủ trong phòng tự học 1 tí, do mới thi xong, các bạn đừng chụp lại rồi phốt mình nhé 
+. Xin cảm ơnNguyễn Thị Ngọc Trang
+chưa nên mới bị chụp á",FACILITIES,Aspect Miss,Present,Absent
+"Mình xin phép ngủ trong phòng tự học 1 tí, do mới thi xong, các bạn đừng chụp lại rồi phốt mình nhé 
+. Xin cảm ơnNguyễn Thị Ngọc Trang
+chưa nên mới bị chụp á",OTHER,Aspect False Alarm,Absent,Present
+"Link 2 bài phốt bên IUH đây ạ, tên FB không giống nhưng tên ZL thì y hệt nhé mọi người, mọi người xem bên đấy có người mất hẳn gần 500k 1 khoá học",FIN-STU,Aspect False Alarm,Absent,Present
+"Học ngành nào liên quan đến nghề DN tuyển chọn, còn những kiến thức ngoài thì học thêm...",CAREER,Aspect Miss,Present,Absent
+"Review có tâm quá ạ, cin đa tạ chủ thớt",OTHER,Sentiment Mismatch,Tích cực,Trung tính
+hong sao đâu bạn cứ lạc quan lên. mình học KDQT giờ cũng thất nghiệp nè. từ từ rồi mọi chuyện sẽ tốt lên,SUP-SERV,Aspect False Alarm,Absent,Present
+hong sao đâu bạn cứ lạc quan lên. mình học KDQT giờ cũng thất nghiệp nè. từ từ rồi mọi chuyện sẽ tốt lên,CAREER,Aspect Miss,Present,Absent
+"""Logistics ở ueh có 2 hướng: Công nghệ Logistics và Logistics và chuỗi cung ứng. Không biết em muốn tư vấn ngành nào""",EDU-PROG,Sentiment Mismatch,Trung tính,Tích cực
+"""Huỳnh Kim Thúy chạy đi em ơi""",EDU-PROG,Aspect False Alarm,Absent,Present
+"ktx xịn nha emmm, có sân cầu lông, bóng chuyền, bóng đá, bóng rổ, gym, yoga, phòng võ thuật, ...
+Mỗi phòng có đều có máy giặt, tủ lạnh, máy lạnh (tùy phòng)
+Hiện tại có 3 - 4 bếp chung ở các tầng, thoải mái nấu ăn nha, có cả căn tin ngay trong ktx luon nè, ngon, vệ sinh, giá 20 - 30k, xung quanh cũng bán rất nhiều đồ ăn vặt, ăn chính nữa
+Em theo dõi page ktx để theo dõi đăng kí nghennn",FACILITIES,Aspect False Alarm,Absent,Present
+Hay bạn thử bảo lưu học?,EDU-PROG,Aspect Miss,Present,Absent
+Hay bạn thử bảo lưu học?,FIN-STU,Aspect False Alarm,Absent,Present
+"""Chào anh/chị/bạn, em/mình là đại diện Ban tổ chức chương trình...""",STAFF,Aspect Miss,Present,Absent
+"""Chào anh/chị/bạn, em/mình là đại diện Ban tổ chức chương trình...""",EXTRA,Aspect False Alarm,Absent,Present
+"Jassie Doan e hc kdqt, hệ chuẩn ạ",EDU-PROG,Aspect False Alarm,Absent,Present
+"Jassie Doan e hc kdqt, hệ chuẩn ạ",FIN-STU,Aspect Miss,Present,Absent
+Khánh Nguyễn những chúa tể học ké giơ tay,STU-QUAL,Aspect Miss,Present,Absent
+Khánh Nguyễn những chúa tể học ké giơ tay,OTHER,Aspect False Alarm,Absent,Present
+Trần Hoàng Phương nghe nói chị này thành tích NCKH dữ lắm nè,STU-QUAL,Aspect False Alarm,Absent,Present
+"Nghe lời anh Đen Vâu “Khi mày yêu cuộc đời, cuộc đời cũng sẽ yêu mày đắm say"", ko gì là vô ích cả, do bẹn đã hi vọng nhiều hoi",STU-QUAL,Aspect Miss,Present,Absent
+"Nghe lời anh Đen Vâu “Khi mày yêu cuộc đời, cuộc đời cũng sẽ yêu mày đắm say"", ko gì là vô ích cả, do bẹn đã hi vọng nhiều hoi",OTHER,Aspect False Alarm,Absent,Present
+"""https://m.me/ch/AbaWhpc4JYKvoaK0/ Em có thể vô box chat này hỏi thầy cô nhaa""",EDU-PROG,Aspect Miss,Present,Absent
+chị học song ngành có cảm thấy nặng nề quá kh ạ,EDU-PROG,Aspect Miss,Present,Absent
+"Nguyen Duong Quoc Anh mình lên trang dsa xem thì nó như vậy đó ạ, mình không biết đúng không nữa",FIN-STU,Aspect False Alarm,Absent,Present
+"Huy Bảo yeah giật tít thôi ông, đang tìm sự chú ý, một phần đang thử test kỹ năng content giật tít của tui",EDU-PROG,Aspect False Alarm,Absent,Present
+"Huy Bảo yeah giật tít thôi ông, đang tìm sự chú ý, một phần đang thử test kỹ năng content giật tít của tui",OTHER,Aspect Miss,Present,Absent
+"Trễ tầm 10 ngày vô tư mà, trễ quá thì Mail cô Xuân tâm đk lại thôi mà. Miễn tầm trước khi bắt đầu kỳ mới tầm 1 tuần đóng tiền đk là đc à bạn. Vô tư đi",FIN-STU,Aspect False Alarm,Absent,Present
+dạ agency về tech ở vị trí Business Development. Headquater ở Mỹ nhưng branches thì chỉ có ở VN và 1 nước nữa thôi ạ,CAREER,Aspect Miss,Present,Absent
+tài chính công ở trường mình ok hong ac ơi,EDU-PROG,Aspect Miss,Present,Absent
+"Xuân Hiếu em có làm thêm ak, nhma hphi như v thì cũng chịu",CAREER,Aspect False Alarm,Absent,Present
+Ngọc Phúc đối với các nguồn từ thư viện UEH thì em có thể đăng nhập bằng tài khoản sinh viên để xem. Còn các nguồn khác thì em bẻ khoá bằng sci-hub để xem nhé.,RES-QUAL,Sentiment Mismatch,Trung tính,Tích cực
+em buồn thiệc lun ớ…,FIN-STU,Aspect Miss,Present,Absent
+em buồn thiệc lun ớ…,OTHER,Aspect False Alarm,Absent,Present
+"Cơ hội thực tập ngành này khá ít, mọi người nên chủ động tìm kiếm từ sớm nhé",CAREER,Sentiment Mismatch,Trung tính,Tích cực
+Giang Minh Tiếnn này là em có cả list cho sếp lun,CAREER,Aspect False Alarm,Absent,Present
+Giang Minh Tiếnn này là em có cả list cho sếp lun,OTHER,Aspect Miss,Present,Absent
+"mỗi năm tăng 10%, năm nhất k49 vừa rồi là 850/tín thì là tăng 85k cho năm 2 mà trường làm tròn lên 90k thôi á mà =))))))))",FIN-STU,Sentiment Mismatch,Trung tính,Tiêu cực
+Dạ anh chị cho em xin review ngành truyền thông số & thiết kế đa phương tiện với ạ 🥹 em yêu thích thiết kế nhưng ko giỏi vẽ lắm ạ 😭,EDU-PROG,Aspect False Alarm,Absent,Present
+Thứ nhất điểm kì 1 của em sẽ không quyết định được các điểm của kì sau nên em phải cố gắng để đạt những con điểm ưng ý vào các kì sau... Chúc em học tốt và bớt tự ti nhé.,EDU-PROG,Aspect Miss,Present,Absent
+Thứ nhất điểm kì 1 của em sẽ không quyết định được các điểm của kì sau nên em phải cố gắng để đạt những con điểm ưng ý vào các kì sau... Chúc em học tốt và bớt tự ti nhé.,STU-QUAL,Aspect False Alarm,Absent,Present
+"Dạ em thấy trường mình có ngành mới là ArtTech Công nghệ nghệ thuật ấy
+Ngành này là năm nay tuyển sinh lần đầu ạ?
+Nếu đky xét học bạ thì điểm chuẩn ngành mới này sẽ cao hay thấp ạ? Nếu đc thì cho em...Người tham gia ẩn danh thg thì trong tầm từ 30-35tr á",EDU-PROG,Aspect False Alarm,Absent,Present
+"mấy tài liệu trên khi em làm thấy bắt phải mua hic, có nguồn nào miễn phí mà uy tín hong ạ",FIN-STU,Aspect False Alarm,Absent,Present
+"mấy tài liệu trên khi em làm thấy bắt phải mua hic, có nguồn nào miễn phí mà uy tín hong ạ",RES-QUAL,Aspect Miss,Present,Absent
+"Mình sắp tới là kỳ thực tập
+Nhưng mình bị rớt 1 môn và sẽ bị trễ tốt nghiệp. Mình đang stress với việc là nếu như vậy có được giữ bằng giỏi không, mình cũng sẽ học cải thiện điểm vài môn (không rớt nhưng điểm thấp). Mà mẹ mình thì lại muốn mình tốt nghiệp đúng hạn. Mình đang chán nản, không biết nên nói với phụ huynh không. Mình lại bị gánh nặng tài chính. Mình mà nói chắc mẹ mình thất vọng lắm 
+. 
+Với cho mình hỏi nếu mà học cải thiện lại môn như vậy thì mình có kịp ra trường vào 2025 ko. Mình khoa nn k47Tâm Nguyễn
+bạn ơi cho mình hỏi là môn học kết thúc vào tháng 12 thì có đc xét tốt nghiệp đợt tháng 3 không b",STU-QUAL,Aspect False Alarm,Absent,Present
+"#33380
+02/06/2024 21:13:50
+Xin phép ad 
+Cảm ơn Em và muốn tìm ra Em cô sinh năm 3 UEH .
+Mình người Hà Nội vào TPHCM đi khảo sát thị trường , buổi tối ngày 2/6 mình có đi ở đường hoa nguyễn huệ về bằng xe buýt 03 về ngã tư ga , lúc lên xe mình hỏi bác bán vé xuống điểm đó thì bác bảo đoạn đi cùng bạn nữ này ,Em ấy nhìn cá tính và xinh dù bịt khẩu trang nhưng mình cảm nhận được ! Lúc xuống xe em chỉ đường mình và hỏi thăm mình xem  cuộc sống sài gòn cảm thấy thế nào , mình nhát nên ngại chỉ dám hỏi em học trường nào và năm mấy rồi , em bảo Em học UEH năm 3 anh ạ , rồi em đi .
+Thật cảm ơn em nhiều lắm và muốn tìm được em trên này vì anh thích em rồi , mong mọi ad và người giúp đỡ ạ .
+
+
+ 33380",OTHER,Sentiment Mismatch,Tích cực,Trung tính
+"""C mìnk đã truyền cảm hứng thành công choa 78.000 ngừi khác nựa""",OTHER,Aspect Miss,Present,Absent
+Thầy Ngô Trấn Vũ dạy ổn lém á,STAFF,Aspect False Alarm,Absent,Present
+Thầy Ngô Trấn Vũ dạy ổn lém á,STU-QUAL,Aspect Miss,Present,Absent
+Nếu em đã biết vậy thì ráng cố gắng ở HK sau là được rồi... Nói tóm lại em cứ nghĩ về gia đình để có thêm động lực thêm cho kỳ sau nha bé.,FIN-STU,Aspect False Alarm,Absent,Present
+Nếu em đã biết vậy thì ráng cố gắng ở HK sau là được rồi... Nói tóm lại em cứ nghĩ về gia đình để có thêm động lực thêm cho kỳ sau nha bé.,STU-QUAL,Aspect Miss,Present,Absent
+"cứ làm tiếp thôi em, làm xong mốt nộp nnct cũng được nè",RES-QUAL,Aspect Miss,Present,Absent
+1. cô xink iu Vũ Thu Hằng,STAFF,Aspect Miss,Present,Absent
+1. cô xink iu Vũ Thu Hằng,EXTRA,Aspect False Alarm,Absent,Present
+"Tại em có thấy bữa tư vấn tuyển sinh, học phí K50 ngành em là 1.085.000/tín lận...",FIN-STU,Sentiment Mismatch,Tiêu cực,Trung tính
+"AIESEC TẠI VIỆT NAM MỞ ĐƠN TUYỂN THÀNH VIÊN - MÙA THU 2024
+“Đã bao giờ bạn cảm thấy khó khăn khi bước vào một môi trường mới?”
+“Đã bao giờ bạn cảm thấy chơi vơi khi mới bước chân vào đại học?”
+“Đã bao giờ bạn cảm thấy mình còn thiếu một môi trường để trải nghiệm và phát triển?”
+Vì vậy, AIESEC quay trở lại để tìm kiếm những người đồng đội mới, những bạn trẻ đang có mong muốn phát triển bản thân, thực hành những giá trị lãnh đạo và mang lại ảnh hưởng đến cho người trẻ. Chúng mình t… Xem thêmCatherine Ngân Nguyễn
+cho em ké với",EXTRA,Sentiment Mismatch,Tích cực,Trung tính
+Rồi hành xác bạn vậy hả?,STU-QUAL,Aspect Miss,Present,Absent
+"""đc đó em, em ghi lại mã hp có gì lên dsa mấy thầy cô hỗ trợ cho""",EDU-PROG,Aspect False Alarm,Absent,Present
+"""đc đó em, em ghi lại mã hp có gì lên dsa mấy thầy cô hỗ trợ cho""",SUP-SERV,Aspect Miss,Present,Absent
+Thứ 2 lên PĐT csA đi bạn chứ đang cuối tuần mà,FIN-STU,Aspect False Alarm,Absent,Present
+Thứ 2 lên PĐT csA đi bạn chứ đang cuối tuần mà,CAREER,Aspect False Alarm,Absent,Present
+Thứ 2 lên PĐT csA đi bạn chứ đang cuối tuần mà,OTHER,Aspect Miss,Present,Absent
+"Dạ các anh chị ngành tiếng anh thương mại ơi, em nghe nói ngành học hông xứng đáng với số tiền bỏ ra… 😭 em cần review chân thật từ sinh viên TATM ạ huhu.Được e ơi",EDU-PROG,Sentiment Mismatch,Tích cực,Trung tính
+Mình 95 ĐRL và có khả năng trượt học bổng đây.,FIN-STU,Sentiment Mismatch,Tiêu cực,Tích cực
+“Tuyết Kim đau dùm:)))”,STAFF,Aspect Miss,Present,Absent
+“Tuyết Kim đau dùm:)))”,OTHER,Aspect False Alarm,Absent,Present
+"Có bạn nhé. Sau 6 tuần tình nguyện, bạn sẽ nhận được chứng chỉ từ AIESEC - Tổ chức thanh niên lớn nhất thế giới, giúp bạn làm đẹp CV lắm á",EXTRA,Aspect False Alarm,Absent,Present
+"""có câu trả lời cho mình chưa mấy nhóc K50 ơi, còn hơn 24h nữa thôi đó""",EDU-PROG,Aspect False Alarm,Absent,Present
+"""có câu trả lời cho mình chưa mấy nhóc K50 ơi, còn hơn 24h nữa thôi đó""",STU-QUAL,Aspect Miss,Present,Absent
+"#2. KTX chưa chắc xin đã được nha do xét hỗ trợ của tỉnh thì phải. Ở được thì cũng ổn nhưng cũng có phiền. Ví dụ như lục đục nội bộ, Giới hạn giờ mở/đóng cửa...Ở trọ thì tìm hiểu khu vực an ninh, nhà trọ có phốt hay có .M.A. gì ko. Tốt nhất là NVS riêng",FACILITIES,Aspect Miss,Present,Absent
+"Chuẩn hoặc toàn phần, loại bỏ bán phần liền",EDU-PROG,Aspect Miss,Present,Absent
+"Chuẩn hoặc toàn phần, loại bỏ bán phần liền",FIN-STU,Aspect False Alarm,Absent,Present
+Nguyen Do Y Nhi dạ em cảm ơn chị rất nhiều ạ,STAFF,Aspect False Alarm,Absent,Present
+Nguyen Do Y Nhi dạ em cảm ơn chị rất nhiều ạ,OTHER,Aspect Miss,Present,Absent
+"Bạn ib cho mình nha, mình hướng dẫn cho",OTHER,Aspect Miss,Present,Absent
+Danh Nguyen Gia Huy nghe nói a này năm hai làm cán bộ lương 20tr,CAREER,Sentiment Mismatch,Tích cực,Trung tính
+"Bạn đã đóng thì không sao nha, lên DSA hỏi nè",FIN-STU,Sentiment Mismatch,Tích cực,Trung tính
+"Cho em xin review nghành kế toán doanh nghiệp UEH với ạ? mệt mỏi:))) ko nên học nha, nên chuyển ngành",EDU-PROG,Sentiment Mismatch,Tích cực,Tiêu cực
+"Một vấn đề cần lưu ý là em phải đăng ký đủ số tín chỉ tối thiểu để xét học bổng (thường là tối thiểu 15 tín chỉ/kỳ) và KHÔNG TÍNH các môn Thể chất, GDQP.",FIN-STU,Aspect False Alarm,Absent,Present
+"Nguyễn Duy Nhật Trường
+mình đã có MST rồi với chị cũng trao đổi kĩ về vấn đề lương nên mình cũng yên tâm chút chút",EDU-PROG,Aspect False Alarm,Absent,Present
+"Nguyễn Duy Nhật Trường
+mình đã có MST rồi với chị cũng trao đổi kĩ về vấn đề lương nên mình cũng yên tâm chút chút",CAREER,Aspect Miss,Present,Absent
+“Bạn tham khảo bài này nè (link)”,EDU-PROG,Aspect Miss,Present,Absent
+“Bạn tham khảo bài này nè (link)”,FIN-STU,Aspect False Alarm,Absent,Present
+“Bạn tham khảo bài này nè (link)”,OTHER,Aspect False Alarm,Absent,Present
+"Sáng ngày 15/03/2024
+Tại phòng học B1-804, chúng mình nhặt được món này để quên trong ngăn bàn dãy cuối bên trái (góc trong)
+Bạn nào để quên món trên thì liên hệ Page Thép không gỉ hoặc gọi sđt trên Page để nhận lại nhe
+Chúng mình ở thư viện lầu 6, các bạn liên hệ trước 14h ngày hôm nay nha.",SUP-SERV,Aspect Miss,Present,Absent
+"Sáng ngày 15/03/2024
+Tại phòng học B1-804, chúng mình nhặt được món này để quên trong ngăn bàn dãy cuối bên trái (góc trong)
+Bạn nào để quên món trên thì liên hệ Page Thép không gỉ hoặc gọi sđt trên Page để nhận lại nhe
+Chúng mình ở thư viện lầu 6, các bạn liên hệ trước 14h ngày hôm nay nha.",FACILITIES,Aspect False Alarm,Absent,Present
+"bữa cũng nhờ xem page này mà tui mới vượt qua kiếp nạn NNCT, giờ đang ăn tết bù nè =))))",OTHER,Aspect False Alarm,Absent,Present
+"Mình k32, ngày đó 900k/học kỳ, thiếu tới học kỳ thứ 7 mới đóng...",FIN-STU,Sentiment Mismatch,Trung tính,Tiêu cực
+Anh Thu Nguyen Thúy Hằng Minh Nhật tuyệt trong tuyệt vọng ❤️,EXTRA,Aspect Miss,Present,Absent
+Anh Thu Nguyen Thúy Hằng Minh Nhật tuyệt trong tuyệt vọng ❤️,OTHER,Aspect False Alarm,Absent,Present
+"Dạ thầy thì dễ tính, hồi mik học chia 9 nhóm, mỗi nhóm 6 bạn, nhưng chắc kỳ sau thầy rút kinh nghiệm nhóm đông hơn á, do 9 nhóm thuyết trình lâu. Mà lúc thuyết trình thầy hỏi kỹ lắm ah (về bao đóng, về khoá), lấy bài thuyết trình làm nhóm đó làm điểm giữa kỳ. Còn quá trình thì cá nhân phát biểu được 3 lần (3 sao) thì bằng 1 điểm cộng vô bài giữa kỳ.",STAFF,Aspect Miss,Present,Absent
+"Mời
+Thuỳ Dung
+, lời khuyên là phải đki dc thầy Kha, học hay, còn điểm thì duyên số",STAFF,Sentiment Mismatch,Tích cực,Trung tính
+"bút toán nợ 334/ có 338 có cần thiết trong đề bài này k ạ, ac nào biết giúp e với",EDU-PROG,Aspect Miss,Present,Absent
+Cho em xin review nghành kế toán doanh nghiệp UEH với ạ? Học gì học né ké tón giùm năn nỉ :)),EDU-PROG,Aspect False Alarm,Absent,Present
+"""Thành viên ẩn danh 547 khả năng rất cao cậu ạ, tui có dò thử đáp án rồi""",EDU-PROG,Sentiment Mismatch,Trung tính,Tích cực
+"""Thành viên ẩn danh 547 khả năng rất cao cậu ạ, tui có dò thử đáp án rồi""",STU-QUAL,Aspect False Alarm,Absent,Present
+"""Đại học xanh cùng U 🍀""",EDU-PROG,Aspect False Alarm,Absent,Present
+"""Đại học xanh cùng U 🍀""",OTHER,Aspect Miss,Present,Absent
+907 tiền trọ 4tr4/tháng nha,FIN-STU,Sentiment Mismatch,Trung tính,Tiêu cực
+Thầy mãi đỉnh.,STAFF,Aspect False Alarm,Absent,Present
+Thầy mãi đỉnh.,OTHER,Aspect Miss,Present,Absent
+"Quan trọng là tìm học sinh ở đâu á, trung tâm qua trung gian nhiều khi bị lừa á",FIN-STU,Sentiment Mismatch,Trung tính,Tiêu cực
+"Nguyễn Viên
+re rầu he ô ke - Ban tổ chức chương trình Khám Phá Sự Năng Động 2024",EXTRA,Sentiment Mismatch,Tích cực,Tiêu cực
+"# **📌SERIES REVIEW CÁC MÔN HỌC GIÁO DỤC THỂ CHẤT CHO K50📌**
+# **TẬP 2: CẦU LÔNG 🏸🏸**
+> Tiếp tục với series review các môn học giáo dục thể chất tại UEH cho các em út K50 🌟 Tập 2...Nhã Lam cũng cũng",EDU-PROG,Aspect False Alarm,Absent,Present
+Nguyễn Thắm em đã ib,RES-QUAL,Aspect Miss,Present,Absent
+Nguyễn Thắm em đã ib,OTHER,Aspect False Alarm,Absent,Present
+Có bé k50 nào muốn làm roommate của chị honggg,CAREER,Aspect False Alarm,Absent,Present
+Có bé k50 nào muốn làm roommate của chị honggg,OTHER,Aspect Miss,Present,Absent
+xin review giảng viên môn QTTC ạ,EDU-PROG,Aspect False Alarm,Absent,Present
+xin review giảng viên môn QTTC ạ,OTHER,Aspect Miss,Present,Absent
+"""Thành viên ẩn danh có thể trung tâm sẽ cho mik về sớm hơn lịch nhưng nên đặt vé sau 22 nhe""",EDU-PROG,Aspect Miss,Present,Absent
+"""Thành viên ẩn danh có thể trung tâm sẽ cho mik về sớm hơn lịch nhưng nên đặt vé sau 22 nhe""",OTHER,Aspect False Alarm,Absent,Present
+thường là trượt á em :((,FIN-STU,Aspect Miss,Present,Absent
+thường là trượt á em :((,OTHER,Aspect False Alarm,Absent,Present
+"""Em xem ở link về ngành này nhé https://tuyensinh.ueh.edu.vn/bai-viet/cu-nhan-dai-hoc-chinh-quy-chuyen-nganh-quan-tri-lu-hanh-khoi-nganh-gan-cung-khoi-nganh-lien-thong-cao-dang/""",EDU-PROG,Aspect Miss,Present,Absent
+"“Chương trình nhẹ hơn so với chính quy, học dễ hơn, điểm cao hơn”",EDU-PROG,Aspect False Alarm,Absent,Present
+"“Chương trình nhẹ hơn so với chính quy, học dễ hơn, điểm cao hơn”",FIN-STU,Aspect Miss,Present,Absent
+LINK KHẢO SÁT: https://docs.google.com/.../1FAIpQLSdyur7fl58.../viewform... thanhthuydang080gmail.com,SUP-SERV,Aspect Miss,Present,Absent
+LINK KHẢO SÁT: https://docs.google.com/.../1FAIpQLSdyur7fl58.../viewform... thanhthuydang080gmail.com,OTHER,Aspect False Alarm,Absent,Present
+"Nếu theo cái hình này thì 94, 95 bắt buộc và tự chọn (92, 93). Tổng là 30 tín chỉ lận",EDU-PROG,Aspect Miss,Present,Absent
+"Nếu theo cái hình này thì 94, 95 bắt buộc và tự chọn (92, 93). Tổng là 30 tín chỉ lận",FIN-STU,Aspect False Alarm,Absent,Present
+"Người tham gia ẩn danh 231 đề thi giữa kỳ của cô có khó ko ạ, mình nghe bảo đề gk cô khoai lắm :)))",EDU-PROG,Aspect False Alarm,Absent,Present
+"Người tham gia ẩn danh 231 đề thi giữa kỳ của cô có khó ko ạ, mình nghe bảo đề gk cô khoai lắm :)))",STAFF,Aspect Miss,Present,Absent
+"Chị học cô Nguyệt môn KTTC2 , chắc đây là lần đầu tiên cô dạy KTTCNC1 nên chị ko biết cô có thay đổi cách dạy không, tại đây là môn khó nên toàn thầy cô có thâm niên như cô Cúc, cô Châu, thầy Hùng, thầy Giáp dạy thôi. Hồi chị học cô nguyệt môn KTTC2 cô chia nhóm rồi giao bài tập chương cho từng nhóm đến ngày giải bài tập chưong nào thì nhóm chịu trách nhiệm chương đó sẽ nộp bài cho cô và cô sẽ hỏi câu hỏi liên quan đến lý thuyết nếu nghe giảng sẽ trả lời đc và bắt buộc các bạn trong nhóm phải trả lời. Lúc học cô hiền và tạo điều kiện cho các bạn phát biểu để đqt cao. Nhưng kiểm tra giữa kì thì đề cô khá khó.
+Thầy Bình hài hước và vui tính lúc học cũng ko có gì khó khăn đâu, đề thi thì học gì thì có nấy tại môn này lý thuyết là chủ yếu em học bài là làm bài đc thôi, kể cả thi cuối kì thì cũng hỏi những nội dung lý thuyết là nhiều
+Cô Hải dạy hay dễ hiểu, cô hay gọi tên hoặc truyền mic để làm vd slide hoặc trả lời câu hỏi của cô. Giải bài tập sẽ cho xung phong và phải thuyết trình bài tập trước lớp và cô sẽ kèm 1 vài câu hỏi để xem em có thật sự hiểu bài ko hay chép bài của người khác, nếu ko xung phong cô sẽ gọi tên. Chị học cô Nguyệt môn KTTC2 , chắc đây là lần đầu tiên cô dạy KTTCNC1 nên chị ko biết cô có thay đổi cách dạy không, tại đây là môn khó nên toàn thầy cô có thâm niên như cô Cúc, cô Châu, thầy Hùng, thầy Giáp dạy thôi. Hồi chị học cô nguyệt môn KTTC2 cô chia nhóm rồi giao bài tập chương cho từng nhóm đến ngày giải bài tập chưong nào thì nhóm chịu trách nhiệm chương đó sẽ nộp bài cho cô và cô sẽ hỏi câu hỏi liên quan đến lý thuyết nếu nghe giảng sẽ trả lời đc và bắt buộc các bạn trong nhóm phải trả lời. Lúc học cô hiền và tạo điều kiện cho các bạn phát biểu để đqt cao. Nhưng kiểm tra giữa kì thì đề cô khá khó. Thầy Bình hài hước và vui tính lúc học cũng ko có gì khó khăn đâu, đề thi thì học gì thì có nấy tại môn này lý thuyết là chủ yếu em học bài là làm bài đc thôi, kể cả thi cuối kì thì cũng hỏi những nội dung lý thuyết là nhiều Cô Hải dạy hay dễ hiểu, cô hay gọi tên hoặc truyền mic để làm vd slide hoặc trả lời câu hỏi của cô. Giải bài tập sẽ cho xung phong và phải thuyết trình bài tập trước lớp và cô sẽ kèm 1 vài câu hỏi để xem em có thật sự hiểu bài ko hay chép bài của người khác, nếu ko xung phong cô sẽ gọi tên.",STAFF,Aspect False Alarm,Absent,Present
+"""Không huỷ được online nữa nhưng bứng lên dsa xin huỷ thì được, miễn nằm trong vòng 10 ngày trước khi bắt đầu học cái buổi đầu tiên của môn đó là được""",EDU-PROG,Aspect Miss,Present,Absent
+"""Không huỷ được online nữa nhưng bứng lên dsa xin huỷ thì được, miễn nằm trong vòng 10 ngày trước khi bắt đầu học cái buổi đầu tiên của môn đó là được""",SUP-SERV,Aspect False Alarm,Absent,Present
+"Bạn xem học phần muốn huỷ, rồi lên A.016 xin giấy huỷ học phần, điền nộp luôn nha. Cô huỷ xong học phí sẽ cập nhật lại, bạn đóng luôn. Thường trễ hạn 1 tuần trường sẽ mail báo huỷ học phần, nếu gom được tiền thì bạn cứ đợi tới khi nào trường báo huỷ hẳn quyết định, nếu không đủ nữa thì lên trường xin huỷ nhé",FIN-STU,Aspect False Alarm,Absent,Present
+"61 thì có thể tham khảo hệ thống thông tin kinh doanh nha. Hoặc quản trị cũng ok, chương trình học cũng khá tương đồng với KDQT",EDU-PROG,Aspect False Alarm,Absent,Present
+"61 thì có thể tham khảo hệ thống thông tin kinh doanh nha. Hoặc quản trị cũng ok, chương trình học cũng khá tương đồng với KDQT",SUP-SERV,Aspect Miss,Present,Absent
+Trước thềm thông tin mới đây là UEH500 đã dừng chuyến đi 12 năm của mình thì không biết mn thấy sao ạ huhu,FIN-STU,Aspect False Alarm,Absent,Present
+Góp thêm cho cả nhà: Đề có hỏi mấy câu về tác giả của các mô hình...,EDU-PROG,Aspect Miss,Present,Absent
+Góp thêm cho cả nhà: Đề có hỏi mấy câu về tác giả của các mô hình...,OTHER,Aspect False Alarm,Absent,Present
+"""Mộng Thơ review i kìa""",EDU-PROG,Aspect False Alarm,Absent,Present
+"""Mộng Thơ review i kìa""",OTHER,Aspect Miss,Present,Absent
+Mình thấy cô Trúc Ly khá ok á bạn,STAFF,Aspect Miss,Present,Absent
+Mình thấy cô Trúc Ly khá ok á bạn,STU-QUAL,Aspect False Alarm,Absent,Present
+Sau khi hoàn thành dự án có certi không ạ,CAREER,Aspect False Alarm,Absent,Present
+Sau khi hoàn thành dự án có certi không ạ,EXTRA,Aspect Miss,Present,Absent
+Mình mail cô trinhvt@ueh.edu.vn í.,SUP-SERV,Aspect Miss,Present,Absent
+Mình mail cô trinhvt@ueh.edu.vn í.,STAFF,Aspect False Alarm,Absent,Present
+Chuyên ngành dễ hơn đại cương.,EDU-PROG,Aspect Miss,Present,Absent
+tài chính khó tới vậy hả chị ơi 🫠,EDU-PROG,Sentiment Mismatch,Tiêu cực,Trung tính
+Cho em xin review nghành kế toán doanh nghiệp UEH với ạ? Zuiiiii lómm,EDU-PROG,Sentiment Mismatch,Tích cực,Tiêu cực
+"dạ bạn ơi bạn có key English for economics, lms không ạ",EDU-PROG,Aspect Miss,Present,Absent
+"dạ bạn ơi bạn có key English for economics, lms không ạ",FIN-STU,Aspect False Alarm,Absent,Present
+Thành viên ẩn danh 706 mình kiếm job ở web gì vậy bạn?,FIN-STU,Aspect False Alarm,Absent,Present
+Thành viên ẩn danh 706 mình kiếm job ở web gì vậy bạn?,OTHER,Aspect Miss,Present,Absent
+Ý là bạn fomo là bạn sẽ ăn combo mệt mỏi + đánh mất chính mình...,OTHER,Aspect Miss,Present,Absent
+Như anh này ảnh yêu trường yêu khoa mà ảnh mặc đồng phục 15 ngày 1 tuần luôn nè :)))),EDU-PROG,Aspect Miss,Present,Absent
+"""Chị 2006 năm nhất sương sương 41 củ, muốn gớt nước mắt""",FIN-STU,Aspect Miss,Present,Absent
+Thuỳ Trang t của kì 1 mà h cũm quen r :))) ko vội,EXTRA,Aspect Miss,Present,Absent
+4.0 drl 89 còn mất nè e. cũng 1 phần ngành c năm nào cũng mức hb xuất sắc thoai,FIN-STU,Aspect False Alarm,Absent,Present
+Tải app vssid về. Hoặc lên tra cứu thẻ bhyt,SUP-SERV,Aspect Miss,Present,Absent
+Tải app vssid về. Hoặc lên tra cứu thẻ bhyt,FIN-STU,Aspect False Alarm,Absent,Present
+"Danh sách chính thức cũng chưa có đó bạn, nên là chắc chắn ko kịp rồi Bạn nên tham khảo Tín dụng học tập của DSA",FIN-STU,Aspect False Alarm,Absent,Present
+"M&A cô Uyên 10 điểm không có nhưng nha, cô dễ thương lắm, điểm cô cho cũng dễ thương nữa. tcdn nc thầy Đông , thầy dễ thương lắm, chị gặp thầy tận 3 môn nhưng mà chưa thấy khó chỗ nào luôn đó. MNC cô Trâm, yêu cô nhiều lắm. 3 môn chị ấn tượng mạnh vì thầy cô dễ thương xỉu, đều là những thầy cô gặp nhiều hơn 2 lần.",STAFF,Aspect False Alarm,Absent,Present
+Thầy Tuấn 10 điểm ✨,STAFF,Sentiment Mismatch,Tích cực,Trung tính
+"[XIN THÔNG TIN LỚP HỌC CỦA THẦY ĐINH TIÊN MINH ĐỂ ĐI HỌC KÉ]
+Xin chào mọi người, mặc dù đã là sinh viên năm 3 ngành Marketing nhưng mình vẫn chưa được học môn nào của thầy Minh dạy hết. Vừa rồi mình may mắn được học 1 buổi của thầy và thấy siêu cuốn luôn mọi người ạ, nên mình ngoi lên để xin thông tin lớp của thầy để đi học ké… 
+Mọi người cmt cho mình thời gian với phòng học với nha",EDU-PROG,Aspect Miss,Present,Absent
+"Mình chỉ sợ mình càng đè thêm gánh nặng cho ba mẹ, mình ghét phải chịu đựng cảm giác tội lỗi này quá.",FIN-STU,Aspect Miss,Present,Absent
+Hổm cũng có mấy đứa mặc cái áo màu này đi dụ t đăng ký wifi với mở sim 5G nè bây,SUP-SERV,Aspect False Alarm,Absent,Present
+Hổm cũng có mấy đứa mặc cái áo màu này đi dụ t đăng ký wifi với mở sim 5G nè bây,OTHER,Aspect Miss,Present,Absent
+Đi làm thêm phục vụ ở ngoài full time thì tháng cũng hơn 5tr...,FIN-STU,Aspect Miss,Present,Absent
+"""Nhóm mình cũng bị tách, nma hoan hỉ thui do BTC cũng cố gắng rùi. Có thể là thiếu sót về số lượng TV hoặc phụ huynh tham gia nên phải bổ sung á huhhu""",EXTRA,Aspect False Alarm,Absent,Present
+Bich Tram và mình thích ngành này lắm,EDU-PROG,Aspect False Alarm,Absent,Present
+Bich Tram và mình thích ngành này lắm,STAFF,Aspect Miss,Present,Absent
+"Em có thể tham khảo qua gói Mentor NCKH của UniTutor nha Tutor sẽ hỗ trợ em tìm dữ liệu đáng tin cậy và hiệu quả, chạy Stata hoặc SPSS, hiểu và diễn giải các kết quả từ phân tích dữ liệu, liên hệ với mục tiêu nghiên cứu và các giả thuyết đã đặt ra Em inbox chị để biết thêm về thông tin dịch vụ nha",RES-QUAL,Aspect False Alarm,Absent,Present
+"Có bảng điểm là đc á, còn bằng nộp sau vẫn đc",CAREER,Aspect Miss,Present,Absent
+Nguyễn Mỹ Lệ môn này cũng tùy thuộc vào giảng viên nữa nhé bạn mà môn này mình thấy khá khó vì mình phải làm phân tích market khá kĩ và chi tiết nè và yêu cầu của giảng viên khá khó nữa,EDU-PROG,Aspect False Alarm,Absent,Present
+874 là thẻ của mình đã được sử dụng cho bên khác nhưng bên đấy thấy mình là sinh viên nên nó khoá thẻ...,FIN-STU,Sentiment Mismatch,Tiêu cực,Trung tính
+"Các dự án ở Indo sẽ được làm các hoạt động teamwork nhiều lắm ah, có thể giúp phát triển về teamwork skills nè bạn~",EXTRA,Sentiment Mismatch,Tích cực,Trung tính
+"""Anh này biết cách sử dụng của group quá nè""",OTHER,Aspect Miss,Present,Absent
+Lê Hân tr ơi đóng kiểu này thì chắc e cũng phải đi làm thêm mới có tiền hc ạ,FIN-STU,Aspect False Alarm,Absent,Present
+mình tính tìm chỗ trước hoi,FIN-STU,Aspect False Alarm,Absent,Present
+mình tính tìm chỗ trước hoi,OTHER,Aspect Miss,Present,Absent
+Bạn mình đang 94 muốn lên 100 b có tips hong ạ,FIN-STU,Aspect False Alarm,Absent,Present
+Bạn mình đang 94 muốn lên 100 b có tips hong ạ,EXTRA,Aspect False Alarm,Absent,Present
+"không nha, tại vì hbong HTHT HKC24 là xét điểm của HKD24...",EDU-PROG,Aspect False Alarm,Absent,Present
+Mình thấy trường mình ng hướng nội nhiều mà?,EDU-PROG,Aspect False Alarm,Absent,Present
+Mình thấy trường mình ng hướng nội nhiều mà?,STU-QUAL,Aspect Miss,Present,Absent
+"Momo lãi cao lắm, chọn cái khác đi em",FIN-STU,Sentiment Mismatch,Tiêu cực,Tích cực
+"Momo lãi cao lắm, chọn cái khác đi em",CAREER,Aspect False Alarm,Absent,Present
+Anh học KHMT đây,STAFF,Aspect False Alarm,Absent,Present
+Anh học KHMT đây,CAREER,Aspect Miss,Present,Absent
+"đương nhiên là sg tốt hơn òi nè, môi trường năng động + đông sinh viên, đa dạng văn hóa hơn nữaaa. đi kèm là chi phí như học phí hay sinh hoạt phí của em cũng sẽ tăng hơn, tùy vào kinh tế và mức điểm em có thể đạt được mà cân nhắc nhe, nếu được thì cứ mạnh dạn lên sg dii ha. học ở Vĩnh Long thì hnhu năm 3 em cũng luân chuyển campus lên sg học thì phải (nghe bảo z)",FACILITIES,Aspect Miss,Present,Absent
+Thầy Hà khó nhưng mà thầy rất tạo điều kiện khi kiểm tra giữa kỳ...,STAFF,Aspect False Alarm,Absent,Present
+Thầy Hà khó nhưng mà thầy rất tạo điều kiện khi kiểm tra giữa kỳ...,EXTRA,Aspect Miss,Present,Absent
+"""Lê Phương Nam Bạn vô DSA à""",EDU-PROG,Aspect False Alarm,Absent,Present
+"Xóa app TikTok nếu đang nghiện. Cứ học từng ngày ở trường lúc được giảng thì cuối kỳ lúc ôn lại đỡ thời gian thôi... Và đừng để rớt môn mà nản, rớt thì học lại thôi chứ biết sao giờ.",EDU-PROG,Aspect False Alarm,Absent,Present
+"Xóa app TikTok nếu đang nghiện. Cứ học từng ngày ở trường lúc được giảng thì cuối kỳ lúc ôn lại đỡ thời gian thôi... Và đừng để rớt môn mà nản, rớt thì học lại thôi chứ biết sao giờ.",STU-QUAL,Aspect Miss,Present,Absent
+"""Mng ơi cho em hỏi Em chưa chuyển tiền học phí hck 2024, trưa nay em vào ueh student thì vào phần tài chính sinh viên và lịch học đều xoá hết tất cả lịch học của em rồi, giờ làm sao đây ạ""",FIN-STU,Aspect False Alarm,Absent,Present
+Là svien năm nhất và trong quá trình đang làm bài nghiên cứu dở dang thì tin này sốc thực sự lun ạ huhuhuh,RES-QUAL,Aspect False Alarm,Absent,Present
+"A Minh Đức top mét 8 nè bạn, ielts 8.5",EDU-PROG,Aspect Miss,Present,Absent
+"Cho e hỏi trường mình cơ sở B có những phòng tự học/ thư viện/ chỗ nghỉ trưa ở đâu ạ, e năm nhất biết mỗi thư viện tầng 6 toà B1 mà lúc nào vào cũng hết chỗ",FACILITIES,Sentiment Mismatch,Trung tính,Tiêu cực
+Mình biết có 3 nguồn để cấp cứu tài chính của bạn: 1) học bổng hỗ trợ học tập: cái này nếu hoàn cảnh gia đình đáp ứng đủ điều kiện thì cứ làm đơn gửi cho trường. 2) Vay của khoa: Mình nhớ là nếu khó khăn quá thì mình vẫn có thể vay của khoa với lãi suất 0%. 3) Vay sv: Vay này thì bạn không phải lo trong 4 năm bởi vì tiền lãi sẽ trừ trực tiếp vào số tiền nhận đc nên bạn có thể ra trường đi làm rồi trả dần.,FIN-STU,Aspect False Alarm,Absent,Present
+"Bạn quét NFC để cho mở thêm hạn mức giao dịch i, quét cũng lẹ lắm",FIN-STU,Sentiment Mismatch,Tích cực,Trung tính
+"Mình cảm ơn ạ, để mình thử mạnh dạn hơn do mình cũng nhát khi deal lương",FIN-STU,Aspect Miss,Present,Absent
+"Người tham gia ẩn danh 724 dạ em cảm ơn chị ạ, em cũng muốn một môi trường năng động nhma em không thích ngành chung chung như qtkd hay kdqt lắm ạ huhu. Em khá thích tài chính nhma em nghe đồn khoa F khó lắm phải ko ạ? Nếu khó nhma tiềm năng cao thì em cx chấp nhận tại em cảm thấy lực học mình có khả năng vẫn sẽ kham được ạ huhuhu",STU-QUAL,Aspect False Alarm,Absent,Present
+Làm sao để đổi bệnh viện vậy ạ,SUP-SERV,Aspect Miss,Present,Absent
+"Đi làm thêm phục vụ ở ngoài full time thì tháng cũng hơn 5tr. Trọ thì muốn rẻ thì thuê ở các căn xa xa, mình có nhận cho thuê trọ giá rẻ. Nếu nhu cầu nhắn mình nhé !",FIN-STU,Aspect False Alarm,Absent,Present
+“Học vì ngành đó hot thì coi chừng hối hận đó”,EDU-PROG,Aspect Miss,Present,Absent
+"""Thành viên ẩn danh 246 thích v bạn. Xin vía bạn...""",SUP-SERV,Aspect False Alarm,Absent,Present
+Thành viên ẩn danh web nào vậy bạn chỉ mình với chứ mình cũng nhận từ web trên mạng í.,FIN-STU,Aspect False Alarm,Absent,Present
+Thành viên ẩn danh web nào vậy bạn chỉ mình với chứ mình cũng nhận từ web trên mạng í.,OTHER,Aspect Miss,Present,Absent
+Chủ yếu mình dạy online nên mình không dám deal lương cao ý bạn,FIN-STU,Aspect Miss,Present,Absent
+Chủ yếu mình dạy online nên mình không dám deal lương cao ý bạn,CAREER,Aspect False Alarm,Absent,Present
+dõng dạc thế cơ á,STAFF,Aspect Miss,Present,Absent
+Ê lớp tụi mày ghê á 9tr5 có 9 bạn :))) tại cứ rụng dần hoặc chuyển qua onl,EDU-PROG,Aspect Miss,Present,Absent
+Ê lớp tụi mày ghê á 9tr5 có 9 bạn :))) tại cứ rụng dần hoặc chuyển qua onl,SUP-SERV,Aspect False Alarm,Absent,Present
+874 chắc cà thẻ hết hạn mức á b,FIN-STU,Sentiment Mismatch,Trung tính,Tiêu cực
+"#33374
+
+#1
+13/05/2024 22:58:50
+Chào mọi người,
+Mình là một CSV UEH, hôm nay lên đây mạn phép update về tình trạng độc thân của bản thân và tìm hiểu về tình hình nữ nhi quốc UEH hiện tại, cũng đã chia tay CFS đc một thời gian khá là dàiiiiii từ khi mình rời trường 😂
+
+Giới thiệu chút về bản thân, ngoại hình thì mình được đánh giá là cao ráo, ưa nhìn; còn tính cách thì mình là người hơi nội tâm và sống khá thiên về cảm xúc.
+
+Mình mong muốn tìm 1 bạn nữ dễ thương, bạn cao dưới 1m75 là đủ để mình chở che rồi
+Gu mình là kiểu con gái hòa đồng, biết thấu hiểu và mang năng lượng tích cực một chút, không cần phải quá giỏi giang. 
+
+Ngoài ra, nếu có thể cùng chung sở thích xem phim(thể loại: hoạt hình, hài, hành động,...ncl whatever trừ phim kinh dị ra 😂😂), hoặc ăn uống, tập gym, thể thao cùng mình thì càng tốt, vì mình đi làm nên thời gian rảnh của mình hầu hết là cuối tuần. 
+
+Tới đây hy vọng đã có thể match được một phần tính cách của bạn, phần còn lại có thể nói chuyện và từ từ tìm hiểu.
+Nếu bạn/em muốn tìm 1 người yêu dễ thương có 102 như mình/anh, thì hãy thả tym nha anh sẽ chủ động inb.
+
+P/s: Thật sự nghiêm túc thì hãy thả tym nha, nếu không là không được inb đâu nhé 😂
+
+#2
+18/05/2024 16:55:49
+18/05 
+Mình muốn tìm 1 anh người yêu bình thường ạ!!!
+Cảm ơn cfs UEH đã xác nhận.
+
+Giới thiệu về mình trước 😊😊
+Mình là Nữ 23 tuổi.
+Quê quán : miền trung thân yêu
+Sở thích : đi du lịch, khám phá nhiều nơi, kiếm nhiều tiền 🤑🤑
+Tính tình : cởi mở, hòa đồng, cười nhiều
+Đặt biệt thích: Nam mũm mĩm 🫠🫠
+Mong muốn : tìm gấu tâm sự vs nhau vui buồn trong cuộc sống, cùng nhau trải qua thời gian tuổi trẻ tươi đẹp. Cùng kiếm nhiều tiền 🫠🫠
+
+Nếu quan tâm, anh hãy thả phẫn nộ 😡
+
+Cảm ơn rất nhiều 😊😊
+
+
+ 33374",OTHER,Aspect False Alarm,Absent,Present
+Nguyễn Phát hnhu hiến máu ở ngoài mới cập nhật mục 4 á b,EXTRA,Aspect Miss,Present,Absent
+"Lê Thư
+quậy ác - Góc tìm đồng đội Hội thao Khoa Quản trị",EXTRA,Sentiment Mismatch,Trung tính,Tiêu cực
+õmg elm chưa sẵn sàng,EDU-PROG,Aspect False Alarm,Absent,Present
+õmg elm chưa sẵn sàng,OTHER,Aspect Miss,Present,Absent
+"""cho em xin review chân thật về isb ạ ( học phí, độ nặng chương trình học .....) em 6.5 ielts vào có bị thua bạn bè hay k ạ, em nghe nói ai cũng 7.""",EDU-PROG,Aspect Miss,Present,Absent
+Quét NFC đi hong ra ngân hàng nhờ cho lẹ,FIN-STU,Sentiment Mismatch,Tích cực,Trung tính

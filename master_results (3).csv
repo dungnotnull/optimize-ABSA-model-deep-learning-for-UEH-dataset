@@ -1,0 +1,5 @@
+Model,Description,N_seeds,Train_size,Test_size,Aspect_Acc_mean,Aspect_F1_mean,Aspect_F1_std,Aspect_Prec_mean,Aspect_Rec_mean,Sentiment_Acc_mean,Sentiment_F1_mean,Sentiment_F1_std,Sentiment_Prec_mean,Sentiment_Rec_mean,Aspect_F1,Sentiment_F1
+E_Baseline,PhoBERT Baseline | Orig data | No augment,10,2010,402,0.8626,0.5983,0.0063,0.5917,0.6095,0.7225,0.5387,0.1369,0.6415,0.7,0.5983 ± 0.0063,0.5387 ± 0.1369
+D_Full,PhoBERT Improved | Orig+Add data | With augment,10,9038,402,0.9205,0.7677,0.0142,0.7486,0.7942,0.7276,0.5578,0.0283,0.6832,0.7038,0.7677 ± 0.0142,0.5578 ± 0.0283
+F_ImprovedAug,PhoBERT Improved | Orig data | With augment,10,5470,402,0.916,0.7337,0.0643,0.73,0.7397,0.7198,0.5063,0.0255,0.668,0.6848,0.7337 ± 0.0643,0.5063 ± 0.0255
+G_ImprovedNoAug,PhoBERT Improved | Orig data | No augment,10,2010,402,0.88,0.6256,0.0579,0.6302,0.6385,0.6962,0.565,0.0339,0.6105,0.6547,0.6256 ± 0.0579,0.5650 ± 0.0339
